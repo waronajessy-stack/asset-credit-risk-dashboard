@@ -1,0 +1,17 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local secrets (never commit credentials)
+.streamlit/secrets.toml
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
